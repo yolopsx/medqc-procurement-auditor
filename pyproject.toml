@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medqc-procurement-auditor"
+version = "0.1.0"
+description = "医疗设备采购参数智能合规审查工作台（确定性规则 + TCO 冰山 + 受控 AI）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+medqc-auditor = "medqc_auditor.server:serve"
+
+[tool.setuptools]
+packages = ["medqc_auditor"]
+
+[tool.setuptools.package-data]
+medqc_auditor = ["web/*.html", "web/*.css", "samples/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

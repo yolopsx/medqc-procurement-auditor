@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+*.log
+dist/
+build/
+*.egg-info/
+.env
+.env.*
+*内部会审修改意见表*.md
+*内部会审修改意见表*.html
+*内部会审修改意见表*.pdf
